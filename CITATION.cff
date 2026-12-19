@@ -4,7 +4,7 @@ type: software
 title: "insulator-flashover-sim: physics-based simulation and machine-learning code and data for pollution flashover of SiR, EPDM, porcelain and glass insulators"
 version: 1.0.0
 date-released: 2026-12-19
-# doi: 10.5281/zenodo.XXXXXXX   # add the version DOI after the first Zenodo release
+doi: 10.5281/zenodo.25427052   # concept DOI (all versions); v1.0.0: 10.5281/zenodo.25427053
 license: MIT
 repository-code: "https://github.com/tahaozcelik-hub/insulator-flashover-sim"
 authors:
