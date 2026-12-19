@@ -1,0 +1,42 @@
+{
+  "title": "insulator-flashover-sim: physics-based simulation and machine-learning code for pollution flashover of SiR, EPDM, porcelain and glass insulators",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>MATLAB and Python code accompanying the article <em>Physics-Based Simulation of Pollution Flashover of Composite and Cap-and-Pin Insulators: Hydrophobicity Dynamics, Uncertainty Quantification and Data-Driven Monitoring</em> (submitted to IEEE Transactions on Dielectrics and Electrical Insulation).</p><p>The repository contains (i) a calibrated generalized Obenaus/Wilkins static flashover model and a dynamic Mayr arc model with wetting and hydrophobicity (STRI HC1-HC7) dynamics (Module A), (ii) FEM / capacitance-ladder electric-field computation for composite and cap-and-pin insulators at 34.5, 154 and 380 kV (Module B), (iii) generation of a 100 000-scenario static dataset and of leakage-current monitoring time series, with machine-learning surrogates and early-warning models including LSTM, 1D-CNN/TCN and Transformer (Module C), (iv) a synthetic spray-test image generator and CNN hydrophobicity classifiers (Module D), plus Sobol sensitivity analysis and Bayesian (MCMC) calibration. Small result files are included; the large generated datasets and trained model weights are published in a separate Zenodo data record (CC BY 4.0).</p>",
+  "creators": [
+    {
+      "name": "Külekçioğlu, Fatma Rumeysa",
+      "affiliation": "Fırat University, Department of Electrical and Electronics Engineering",
+      "orcid": "0000-0002-2171-0904"
+    },
+    {
+      "name": "Özçelik, Salih Taha Alperen",
+      "affiliation": "Bingöl University, Department of Electrical and Electronic Engineering",
+      "orcid": "0000-0002-7929-7542"
+    },
+    {
+      "name": "Gençoğlu, Muhsin Tunay",
+      "affiliation": "Fırat University, Department of Electrical and Electronics Engineering",
+      "orcid": "0000-0002-1774-1986"
+    }
+  ],
+  "keywords": [
+    "pollution flashover",
+    "outdoor insulation",
+    "silicone rubber",
+    "EPDM",
+    "porcelain insulator",
+    "glass insulator",
+    "hydrophobicity",
+    "Obenaus model",
+    "Mayr arc model",
+    "finite element method",
+    "Sobol sensitivity analysis",
+    "Bayesian calibration",
+    "leakage current",
+    "machine learning",
+    "deep learning"
+  ]
+}

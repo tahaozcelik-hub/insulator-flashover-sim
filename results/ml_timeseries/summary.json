@@ -1,0 +1,8 @@
+{
+  "best_model_24h": "Transformer",
+  "n_onsets": 468,
+  "lead_time_median_h": 23.333333333333332,
+  "lead_time_p25_h": 12.0,
+  "warned_ge_1h_frac": 0.8782051282051282,
+  "false_alarm_days_per_day": 0.007366148434045599
+}

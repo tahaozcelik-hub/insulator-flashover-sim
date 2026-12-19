@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it using the metadata below (and the associated article)."
+type: software
+title: "insulator-flashover-sim: physics-based simulation and machine-learning code and data for pollution flashover of SiR, EPDM, porcelain and glass insulators"
+version: 1.0.0
+date-released: 2026-12-19
+# doi: 10.5281/zenodo.XXXXXXX   # add the version DOI after the first Zenodo release
+license: MIT
+repository-code: "https://github.com/tahaozcelik-hub/insulator-flashover-sim"
+authors:
+  - given-names: Fatma Rumeysa
+    family-names: Külekçioğlu
+    orcid: "https://orcid.org/0000-0002-2171-0904"
+    affiliation: "Department of Electrical and Electronics Engineering, Faculty of Engineering, Fırat University, Elazığ, Türkiye"
+  - given-names: Salih Taha Alperen
+    family-names: Özçelik
+    orcid: "https://orcid.org/0000-0002-7929-7542"
+    affiliation: "Department of Electrical and Electronic Engineering, Faculty of Engineering, Bingöl University, Bingöl, Türkiye"
+  - given-names: Muhsin Tunay
+    family-names: Gençoğlu
+    orcid: "https://orcid.org/0000-0002-1774-1986"
+    affiliation: "Department of Electrical and Electronics Engineering, Faculty of Engineering, Fırat University, Elazığ, Türkiye"
+keywords:
+  - pollution flashover
+  - outdoor insulation
+  - silicone rubber
+  - EPDM
+  - porcelain
+  - glass insulator
+  - hydrophobicity
+  - Obenaus model
+  - Mayr arc model
+  - finite element method
+  - Sobol sensitivity analysis
+  - Bayesian calibration
+  - leakage current
+  - machine learning
+  - deep learning
+abstract: >-
+  MATLAB and Python code, generated datasets and results for a simulation-only
+  study of pollution flashover of silicone rubber (SiR), EPDM, porcelain and glass
+  insulators at 34.5, 154 and 380 kV. The physical model combines a calibrated
+  generalized Obenaus/Wilkins static model and a dynamic Mayr arc model with
+  wetting, hydrophobicity (STRI HC1-HC7) dynamics and FEM / capacitance-ladder
+  field computation. It is used for global (Sobol) sensitivity analysis, Bayesian
+  (MCMC) calibration, a 100 000-scenario static dataset for machine-learning
+  surrogates, leakage-current time series for early-warning models (threshold,
+  XGBoost, LSTM, 1D-CNN/TCN, Transformer) and synthetic spray-test images for
+  CNN-based hydrophobicity classification.
+# After acceptance, add the article as preferred-citation, e.g.:
+# preferred-citation:
+#   type: article
+#   title: "Physics-Based Simulation of Pollution Flashover of Composite and Cap-and-Pin Insulators: Hydrophobicity Dynamics, Uncertainty Quantification and Data-Driven Monitoring"
+#   journal: "IEEE Transactions on Dielectrics and Electrical Insulation"
+#   doi: 10.1109/TDEI.XXXX.XXXXXXX
+#   authors: (same as above)

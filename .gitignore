@@ -1,0 +1,33 @@
+# --- large generated data: distributed via the Zenodo record, not git ---
+data/raw/dataset_static.csv
+data/raw/timeseries.mat
+data/raw/timeseries_meta.csv
+data/raw/hc_images.npz
+data/raw/hc_images_meta.csv
+data/processed/bayes_posterior.mat
+results/bayes/*/posterior.mat
+results/sensitivity/sensitivity.mat
+results/**/*.pt
+*.zip
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- MATLAB ---
+*.asv
+*.autosave
+*.mex*
+slprj/
+*.log
+codegen/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

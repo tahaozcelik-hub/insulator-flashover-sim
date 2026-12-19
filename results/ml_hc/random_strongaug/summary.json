@@ -1,0 +1,6 @@
+{
+ "split": "random",
+ "best_model": "SmallCNN",
+ "n_test": 3150,
+ "robustness_blur2_noise0.06_acc": 0.559047619047619
+}

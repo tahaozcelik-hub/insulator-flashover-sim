@@ -1,0 +1,9 @@
+{
+  "data": null,
+  "scenario": "design",
+  "split": "holdout_154",
+  "noise": 0.05,
+  "seed": 0,
+  "max_rows": 0,
+  "target": "u50"
+}

@@ -1,0 +1,9 @@
+{
+  "data": null,
+  "scenario": "design",
+  "split": "random",
+  "noise": 0.05,
+  "seed": 2,
+  "max_rows": 0,
+  "target": "ecreep"
+}

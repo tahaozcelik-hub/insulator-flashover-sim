@@ -1,0 +1,9 @@
+{
+  "data": null,
+  "scenario": "monitoring",
+  "split": "random",
+  "noise": 0.0,
+  "seed": 0,
+  "max_rows": 0,
+  "target": "ecreep"
+}

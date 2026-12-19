@@ -1,0 +1,31 @@
+run,scenario,case,half_width_pct,p05,p95
+literature only,R1_fog_moderate,prior (16 parameters),17.5151723236827,0.832667513070041,1.1829709595437
+literature only,R1_fog_moderate,posterior + 11 parameters prior,21.145527843215202,0.802052879344879,1.22496343620918
+literature only,R1_fog_moderate,calibrated parameters only,18.293270145997003,0.829587317269395,1.19545272018933
+literature only,R2_heavy_long,prior (16 parameters),16.7481694425065,0.849477249935432,1.18444063878556
+literature only,R2_heavy_long,posterior + 11 parameters prior,15.093594289946699,0.857698080229435,1.15956996602837
+literature only,R2_heavy_long,calibrated parameters only,14.1147592422923,0.86374412847286,1.14603931331871
++E1 SiR NSDD series,R1_fog_moderate,prior (16 parameters),17.5151723236827,0.832667513070041,1.1829709595437
++E1 SiR NSDD series,R1_fog_moderate,posterior + 11 parameters prior,11.9678526948856,0.876425642827628,1.11578269672534
++E1 SiR NSDD series,R1_fog_moderate,calibrated parameters only,6.38450330485553,0.93748036320339,1.0651704293005
++E1 SiR NSDD series,R2_heavy_long,prior (16 parameters),16.7481694425065,0.849477249935432,1.18444063878556
++E1 SiR NSDD series,R2_heavy_long,posterior + 11 parameters prior,8.54636475489437,0.91663562350431,1.0875629186022
++E1 SiR NSDD series,R2_heavy_long,calibrated parameters only,6.726081677400931,0.930666838834585,1.0651884723826
++E2 SiR HC series,R1_fog_moderate,prior (16 parameters),17.5151723236827,0.832667513070041,1.1829709595437
++E2 SiR HC series,R1_fog_moderate,posterior + 11 parameters prior,11.334210037015099,0.875460575024485,1.10214477576479
++E2 SiR HC series,R1_fog_moderate,calibrated parameters only,5.2088400416167895,0.94379440269199,1.04797120352433
++E2 SiR HC series,R2_heavy_long,prior (16 parameters),16.7481694425065,0.849477249935432,1.18444063878556
++E2 SiR HC series,R2_heavy_long,posterior + 11 parameters prior,9.43811726015514,0.917571744956108,1.10633409015921
++E2 SiR HC series,R2_heavy_long,calibrated parameters only,8.09628499743583,0.928323722971332,1.09024942292005
++E3 porcelain string,R1_fog_moderate,prior (16 parameters),17.5151723236827,0.832667513070041,1.1829709595437
++E3 porcelain string,R1_fog_moderate,posterior + 11 parameters prior,20.622017467634702,0.811349621307108,1.2237899706598
++E3 porcelain string,R1_fog_moderate,calibrated parameters only,17.5495247645249,0.850292205208949,1.20128270049945
++E3 porcelain string,R2_heavy_long,prior (16 parameters),16.7481694425065,0.849477249935432,1.18444063878556
++E3 porcelain string,R2_heavy_long,posterior + 11 parameters prior,14.622774448831299,0.861473735917079,1.15392922489371
++E3 porcelain string,R2_heavy_long,calibrated parameters only,13.7411630611709,0.867275846011543,1.14209910723496
++E1+E2+E3,R1_fog_moderate,prior (16 parameters),17.5151723236827,0.832667513070041,1.1829709595437
++E1+E2+E3,R1_fog_moderate,posterior + 11 parameters prior,10.469202832187301,0.884093419249283,1.09347747589303
++E1+E2+E3,R1_fog_moderate,calibrated parameters only,3.61476154601462,0.961998843558952,1.03429407447924
++E1+E2+E3,R2_heavy_long,prior (16 parameters),16.7481694425065,0.849477249935432,1.18444063878556
++E1+E2+E3,R2_heavy_long,posterior + 11 parameters prior,7.2615480358330196,0.933570419594684,1.07880138031134
++E1+E2+E3,R2_heavy_long,calibrated parameters only,5.533565171,0.946141264929565,1.05681256834956
